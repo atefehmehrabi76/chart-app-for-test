@@ -31,6 +31,7 @@ export default function App() {
         const isSingle = typeof chart.data[0][1] === "number";
         return (
           <div key={index}>
+            <h1 className="text-red-700 mt-10">{chart.title}</h1>
             {isSingle ? (
               <SingleLineChart data={chart.data} />
             ) : (
